@@ -32,10 +32,8 @@ const pages: Entry[] = [
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const lastModified = new Date();
   const entries: MetadataRoute.Sitemap = pages.map((page) => ({
     url: `${SITE_URL}${page.path}`,
-    lastModified,
     changeFrequency: page.changeFrequency,
     priority: page.priority,
   }));
